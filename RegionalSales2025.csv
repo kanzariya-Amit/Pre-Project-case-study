@@ -1,0 +1,501 @@
+OrderID,Date,CustomerID,Region,ProductName,Category,Quantity,UnitPrice,TotalAmount,OrderStatus,SalesAgent
+ORD0001,2025-03-13,CUST0189,East,Laptop,Electronics,5,252.44,1262.2,Completed,Agent_E
+ORD0002,2025-02-17,CUST0056,West,Smartwatch,Electronics,7,41.46,290.22,Completed,Agent_A
+ORD0003,2025-08-18,CUST0151,North,Perfume,Beauty,9,425.32,3827.88,Cancelled,Agent_A
+ORD0004,2025-04-21,CUST0196,North,Dress,Clothing,6,285.09,1710.54,Completed,Agent_D
+ORD0005,2025-01-23,CUST0187,South,Smartphone,Electronics,6,607.69,3646.14,Completed,Agent_D
+ORD0006,2025-11-13,CUST0093,West,Smartwatch,Electronics,5,831.11,4155.55,Completed,Agent_A
+ORD0007,2025-02-21,CUST0098,North,Jacket,Clothing,2,856.76,1713.52,Completed,Agent_C
+ORD0008,2025-05-17,CUST0180,East,Jacket,Clothing,6,217.41,1304.46,Completed,Agent_B
+ORD0009,2025-05-19,CUST0164,West,Perfume,Beauty,3,467.64,1402.92,Completed,Agent_A
+ORD0010,2025-02-03,CUST0055,North,T-Shirt,Clothing,6,407.15,2442.9,Completed,Agent_D
+ORD0011,2025-05-07,CUST0191,North,Cricket Bat,Sports,3,272.23,816.69,Completed,Agent_D
+ORD0012,2025-03-12,CUST0131,South,Shampoo,Beauty,6,227.13,1362.78,Completed,Agent_A
+ORD0013,2025-08-05,CUST0153,East,Headphones,Electronics,3,794.16,2382.48,Completed,Agent_E
+ORD0014,2025-01-06,CUST0175,East,Dumbbells,Sports,5,971.37,4856.85,Completed,Agent_E
+ORD0015,2025-03-22,CUST0117,East,Vacuum Cleaner,Home & Kitchen,2,300.57,601.14,Returned,Agent_F
+ORD0016,2025-02-24,CUST0161,North,Air Fryer,Home & Kitchen,3,512.6,1537.8,Cancelled,Agent_E
+ORD0017,2025-03-24,CUST0139,East,Perfume,Beauty,3,380.17,1140.51,Completed,Agent_D
+ORD0018,2025-06-07,CUST0062,East,Laptop,Electronics,6,879.93,5279.58,Completed,Agent_E
+ORD0019,2025-09-30,CUST0197,West,Laptop,Electronics,8,817.86,6542.88,Completed,Agent_D
+ORD0020,2025-11-07,CUST0109,West,Perfume,Beauty,5,532.4,2662.0,Returned,Agent_F
+ORD0021,2025-11-29,CUST0096,South,Jacket,Clothing,7,995.2,6966.4,Cancelled,Agent_D
+ORD0022,2025-01-11,CUST0151,West,Headphones,Electronics,4,73.39,293.56,Completed,Agent_A
+ORD0023,2025-01-17,CUST0085,East,Laptop,Electronics,4,76.73,306.92,Completed,Agent_C
+ORD0024,2025-10-20,CUST0148,South,Tennis Racket,Sports,9,140.99,1268.91,Completed,Agent_D
+ORD0025,2025-08-09,CUST0091,South,Tennis Racket,Sports,2,105.96,211.92,Completed,Agent_F
+ORD0026,2025-06-23,CUST0028,West,Laptop,Electronics,1,408.6,408.6,Completed,Agent_E
+ORD0027,2025-08-25,CUST0064,East,Tennis Racket,Sports,7,191.65,1341.55,Completed,Agent_E
+ORD0028,2025-02-17,CUST0193,West,Laptop,Electronics,9,837.67,7539.03,Completed,Agent_D
+ORD0029,2025-03-26,CUST0098,East,Tennis Racket,Sports,7,903.42,6323.94,Returned,Agent_C
+ORD0030,2025-10-12,CUST0170,South,Yoga Mat,Sports,7,699.63,4897.41,Completed,Agent_C
+ORD0031,2025-02-01,CUST0192,North,T-Shirt,Clothing,10,738.38,7383.8,Completed,Agent_E
+ORD0032,2025-09-18,CUST0021,West,Dumbbells,Sports,9,165.86,1492.74,Completed,Agent_A
+ORD0033,2025-10-19,CUST0064,East,Dress,Clothing,2,942.18,1884.36,Completed,Agent_D
+ORD0034,2025-05-14,CUST0053,North,Hair Dryer,Beauty,9,323.21,2908.89,Completed,Agent_D
+ORD0035,2025-02-07,CUST0003,South,Jacket,Clothing,8,323.02,2584.16,Completed,Agent_E
+ORD0036,2025-05-16,CUST0034,North,Laptop,Electronics,9,221.02,1989.18,Cancelled,Agent_B
+ORD0037,2025-10-06,CUST0181,North,Vacuum Cleaner,Home & Kitchen,3,443.8,1331.4,Completed,Agent_F
+ORD0038,2025-12-06,CUST0027,West,Face Cream,Beauty,9,306.38,2757.42,Completed,Agent_A
+ORD0039,2025-04-18,CUST0184,North,Perfume,Beauty,5,288.94,1444.7,Completed,Agent_F
+ORD0040,2025-01-27,CUST0024,South,Air Fryer,Home & Kitchen,8,258.61,2068.88,Cancelled,Agent_A
+ORD0041,2025-05-15,CUST0042,South,Smartphone,Electronics,3,640.74,1922.22,Completed,Agent_D
+ORD0042,2025-12-20,CUST0039,East,Face Cream,Beauty,2,84.49,168.98,Cancelled,Agent_E
+ORD0043,2025-06-07,CUST0094,East,Perfume,Beauty,7,136.17,953.19,Cancelled,Agent_B
+ORD0044,2025-07-28,CUST0159,West,T-Shirt,Clothing,6,782.32,4693.92,Returned,Agent_B
+ORD0045,2025-06-20,CUST0106,West,Jeans,Clothing,7,34.54,241.78,Completed,Agent_F
+ORD0046,2025-04-24,CUST0052,South,Tablet,Electronics,1,860.01,860.01,Completed,Agent_B
+ORD0047,2025-05-23,CUST0018,North,T-Shirt,Clothing,4,404.48,1617.92,Completed,Agent_E
+ORD0048,2025-03-01,CUST0067,West,Dumbbells,Sports,6,939.84,5639.04,Completed,Agent_C
+ORD0049,2025-06-10,CUST0112,East,Laptop,Electronics,10,440.22,4402.2,Completed,Agent_E
+ORD0050,2025-01-01,CUST0134,West,Jacket,Clothing,1,711.7,711.7,Completed,Agent_A
+ORD0051,2025-03-05,CUST0185,North,Air Fryer,Home & Kitchen,6,666.75,4000.5,Completed,Agent_F
+ORD0052,2025-10-11,CUST0033,West,Yoga Mat,Sports,7,700.24,4901.68,Completed,Agent_D
+ORD0053,2025-10-08,CUST0001,North,Sweater,Clothing,10,307.94,3079.4,Completed,Agent_D
+ORD0054,2025-08-15,CUST0173,West,Hair Dryer,Beauty,6,470.34,2822.04,Completed,Agent_F
+ORD0055,2025-11-21,CUST0159,North,T-Shirt,Clothing,5,520.3,2601.5,Completed,Agent_B
+ORD0056,2025-01-24,CUST0063,South,Cookware Set,Home & Kitchen,4,155.88,623.52,Completed,Agent_A
+ORD0057,2025-12-23,CUST0099,South,Cricket Bat,Sports,10,202.49,2024.9,Completed,Agent_B
+ORD0058,2025-12-23,CUST0133,South,Laptop,Electronics,7,226.65,1586.55,Completed,Agent_B
+ORD0059,2025-12-08,CUST0136,North,Tablet,Electronics,3,803.4,2410.2,Returned,Agent_D
+ORD0060,2025-10-08,CUST0115,West,Hair Dryer,Beauty,7,832.26,5825.82,Completed,Agent_D
+ORD0061,2025-05-22,CUST0197,South,Yoga Mat,Sports,4,841.46,3365.84,Completed,Agent_C
+ORD0062,2025-06-21,CUST0082,East,Football,Sports,5,242.15,1210.75,Completed,Agent_B
+ORD0063,2025-07-28,CUST0085,South,Tennis Racket,Sports,4,73.59,294.36,Completed,Agent_B
+ORD0064,2025-01-11,CUST0196,South,Cricket Bat,Sports,10,946.6,9466.0,Completed,Agent_C
+ORD0065,2025-10-07,CUST0155,West,Blender,Home & Kitchen,7,542.84,3799.88,Completed,Agent_C
+ORD0066,2025-12-09,CUST0174,South,Cricket Bat,Sports,1,394.97,394.97,Completed,Agent_D
+ORD0067,2025-07-21,CUST0152,East,Sweater,Clothing,9,36.7,330.3,Completed,Agent_D
+ORD0068,2025-07-14,CUST0084,West,Dress,Clothing,3,59.78,179.34,Completed,Agent_C
+ORD0069,2025-02-11,CUST0121,East,Yoga Mat,Sports,7,259.75,1818.25,Completed,Agent_A
+ORD0070,2025-11-30,CUST0011,East,Cookware Set,Home & Kitchen,2,783.42,1566.84,Returned,Agent_B
+ORD0071,2025-08-31,CUST0172,East,Smartwatch,Electronics,3,246.16,738.48,Completed,Agent_B
+ORD0072,2025-11-07,CUST0192,East,Yoga Mat,Sports,6,176.11,1056.66,Cancelled,Agent_B
+ORD0073,2025-06-09,CUST0148,South,Mixer,Home & Kitchen,10,35.42,354.2,Completed,Agent_F
+ORD0074,2025-11-18,CUST0063,East,T-Shirt,Clothing,10,693.71,6937.1,Completed,Agent_C
+ORD0075,2025-06-27,CUST0137,South,Face Cream,Beauty,10,784.81,7848.1,Completed,Agent_A
+ORD0076,2025-09-08,CUST0028,South,Lipstick,Beauty,1,851.08,851.08,Returned,Agent_F
+ORD0077,2025-09-25,CUST0167,North,Tennis Racket,Sports,7,184.38,1290.66,Completed,Agent_E
+ORD0078,2025-10-31,CUST0069,North,Cricket Bat,Sports,7,827.48,5792.36,Cancelled,Agent_A
+ORD0079,2025-10-19,CUST0157,South,Blender,Home & Kitchen,4,752.97,3011.88,Completed,Agent_D
+ORD0080,2025-05-13,CUST0088,North,Cookware Set,Home & Kitchen,8,220.0,1760.0,Cancelled,Agent_F
+ORD0081,2025-04-08,CUST0022,West,Air Fryer,Home & Kitchen,1,521.46,521.46,Completed,Agent_D
+ORD0082,2025-09-09,CUST0115,East,Perfume,Beauty,8,649.44,5195.52,Completed,Agent_B
+ORD0083,2025-07-08,CUST0122,North,Tennis Racket,Sports,5,667.32,3336.6,Completed,Agent_F
+ORD0084,2025-05-19,CUST0079,North,Lipstick,Beauty,6,705.83,4234.98,Completed,Agent_F
+ORD0085,2025-12-20,CUST0048,West,Jacket,Clothing,2,745.45,1490.9,Completed,Agent_D
+ORD0086,2025-02-21,CUST0050,North,Air Fryer,Home & Kitchen,9,600.82,5407.38,Completed,Agent_B
+ORD0087,2025-01-24,CUST0014,North,Mixer,Home & Kitchen,9,135.32,1217.88,Completed,Agent_B
+ORD0088,2025-08-29,CUST0123,South,Football,Sports,1,578.32,578.32,Completed,Agent_A
+ORD0089,2025-07-25,CUST0126,East,Blender,Home & Kitchen,2,823.89,1647.78,Completed,Agent_F
+ORD0090,2025-06-05,CUST0022,West,Headphones,Electronics,3,813.03,2439.09,Completed,Agent_D
+ORD0091,2025-09-25,CUST0098,South,Hair Dryer,Beauty,10,233.43,2334.3,Returned,Agent_C
+ORD0092,2025-01-31,CUST0157,East,Shampoo,Beauty,5,572.94,2864.7,Returned,Agent_B
+ORD0093,2025-03-30,CUST0142,East,Jacket,Clothing,2,165.49,330.98,Completed,Agent_D
+ORD0094,2025-04-29,CUST0074,North,Dumbbells,Sports,8,298.35,2386.8,Completed,Agent_D
+ORD0095,2025-11-17,CUST0151,West,Headphones,Electronics,5,789.95,3949.75,Completed,Agent_E
+ORD0096,2025-02-06,CUST0016,West,Jeans,Clothing,5,828.36,4141.8,Cancelled,Agent_E
+ORD0097,2025-12-19,CUST0078,South,Lipstick,Beauty,8,133.11,1064.88,Returned,Agent_E
+ORD0098,2025-01-21,CUST0111,North,Shampoo,Beauty,8,89.64,717.12,Completed,Agent_A
+ORD0099,2025-01-11,CUST0196,North,Headphones,Electronics,10,591.25,5912.5,Completed,Agent_B
+ORD0100,2025-04-03,CUST0150,South,Dumbbells,Sports,8,916.91,7335.28,Completed,Agent_D
+ORD0101,2025-06-14,CUST0172,East,Tablet,Electronics,6,414.26,2485.56,Cancelled,Agent_C
+ORD0102,2025-07-25,CUST0195,East,Cricket Bat,Sports,5,665.96,3329.8,Completed,Agent_C
+ORD0103,2025-07-26,CUST0132,East,Vacuum Cleaner,Home & Kitchen,2,970.48,1940.96,Completed,Agent_E
+ORD0104,2025-07-05,CUST0160,South,Cricket Bat,Sports,1,195.71,195.71,Completed,Agent_A
+ORD0105,2025-05-28,CUST0113,South,Jacket,Clothing,9,139.7,1257.3,Completed,Agent_F
+ORD0106,2025-01-08,CUST0142,South,Perfume,Beauty,3,317.64,952.92,Completed,Agent_A
+ORD0107,2025-05-30,CUST0131,North,Football,Sports,3,503.39,1510.17,Completed,Agent_D
+ORD0108,2025-07-16,CUST0049,West,Tennis Racket,Sports,8,555.75,4446.0,Cancelled,Agent_C
+ORD0109,2025-01-02,CUST0073,North,Yoga Mat,Sports,9,274.5,2470.5,Cancelled,Agent_E
+ORD0110,2025-06-26,CUST0086,South,Tennis Racket,Sports,8,543.19,4345.52,Completed,Agent_C
+ORD0111,2025-07-30,CUST0012,North,Jeans,Clothing,10,389.14,3891.4,Completed,Agent_F
+ORD0112,2025-01-19,CUST0033,North,Cricket Bat,Sports,3,500.38,1501.14,Cancelled,Agent_D
+ORD0113,2025-03-15,CUST0105,West,Smartwatch,Electronics,8,25.19,201.52,Completed,Agent_C
+ORD0114,2025-06-18,CUST0173,South,Air Fryer,Home & Kitchen,7,653.34,4573.38,Returned,Agent_F
+ORD0115,2025-05-01,CUST0162,North,Dumbbells,Sports,1,621.28,621.28,Returned,Agent_F
+ORD0116,2025-12-27,CUST0026,South,Tablet,Electronics,2,762.77,1525.54,Completed,Agent_C
+ORD0117,2025-05-31,CUST0092,North,Laptop,Electronics,6,798.18,4789.08,Completed,Agent_B
+ORD0118,2025-04-03,CUST0044,West,Shampoo,Beauty,10,684.98,6849.8,Completed,Agent_D
+ORD0119,2025-03-15,CUST0060,South,Perfume,Beauty,8,913.7,7309.6,Completed,Agent_D
+ORD0120,2025-12-13,CUST0140,West,Mixer,Home & Kitchen,8,902.2,7217.6,Completed,Agent_C
+ORD0121,2025-08-22,CUST0078,West,Lipstick,Beauty,7,693.41,4853.87,Returned,Agent_D
+ORD0122,2025-10-22,CUST0076,North,Headphones,Electronics,7,576.2,4033.4,Completed,Agent_F
+ORD0123,2025-12-18,CUST0200,East,Yoga Mat,Sports,1,570.27,570.27,Returned,Agent_F
+ORD0124,2025-06-30,CUST0057,West,Yoga Mat,Sports,4,610.99,2443.96,Completed,Agent_F
+ORD0125,2025-08-14,CUST0009,North,T-Shirt,Clothing,1,315.84,315.84,Completed,Agent_A
+ORD0126,2025-03-09,CUST0139,North,Vacuum Cleaner,Home & Kitchen,7,183.88,1287.16,Completed,Agent_C
+ORD0127,2025-06-01,CUST0192,North,Jacket,Clothing,8,967.71,7741.68,Cancelled,Agent_D
+ORD0128,2025-12-12,CUST0102,North,Headphones,Electronics,4,861.54,3446.16,Completed,Agent_D
+ORD0129,2025-07-08,CUST0173,North,Smartphone,Electronics,9,132.35,1191.15,Completed,Agent_F
+ORD0130,2025-11-14,CUST0144,North,Mixer,Home & Kitchen,4,476.76,1907.04,Returned,Agent_B
+ORD0131,2025-03-01,CUST0036,East,Tablet,Electronics,5,652.75,3263.75,Returned,Agent_C
+ORD0132,2025-10-03,CUST0035,South,Football,Sports,2,242.45,484.9,Completed,Agent_F
+ORD0133,2025-03-21,CUST0107,East,Shampoo,Beauty,10,744.85,7448.5,Cancelled,Agent_E
+ORD0134,2025-04-22,CUST0114,South,Yoga Mat,Sports,1,693.38,693.38,Returned,Agent_C
+ORD0135,2025-11-27,CUST0092,East,Smartphone,Electronics,9,902.68,8124.12,Completed,Agent_B
+ORD0136,2025-11-25,CUST0164,East,Tablet,Electronics,2,666.14,1332.28,Completed,Agent_C
+ORD0137,2025-10-11,CUST0054,West,Jeans,Clothing,10,213.15,2131.5,Cancelled,Agent_B
+ORD0138,2025-03-16,CUST0034,North,Cookware Set,Home & Kitchen,10,12.81,128.1,Cancelled,Agent_A
+ORD0139,2025-05-02,CUST0151,North,Headphones,Electronics,1,364.66,364.66,Completed,Agent_C
+ORD0140,2025-02-02,CUST0122,South,Headphones,Electronics,7,530.82,3715.74,Cancelled,Agent_E
+ORD0141,2025-11-11,CUST0012,North,Face Cream,Beauty,8,508.8,4070.4,Completed,Agent_A
+ORD0142,2025-02-25,CUST0126,South,Tablet,Electronics,7,432.01,3024.07,Completed,Agent_A
+ORD0143,2025-05-21,CUST0160,North,Air Fryer,Home & Kitchen,3,75.03,225.09,Completed,Agent_E
+ORD0144,2025-08-09,CUST0026,East,Lipstick,Beauty,8,510.5,4084.0,Cancelled,Agent_F
+ORD0145,2025-04-27,CUST0106,North,Perfume,Beauty,7,457.04,3199.28,Cancelled,Agent_D
+ORD0146,2025-12-07,CUST0066,North,Football,Sports,6,432.5,2595.0,Returned,Agent_F
+ORD0147,2025-02-17,CUST0111,East,Football,Sports,2,833.45,1666.9,Completed,Agent_C
+ORD0148,2025-10-15,CUST0144,North,Sweater,Clothing,1,590.6,590.6,Completed,Agent_D
+ORD0149,2025-11-04,CUST0080,North,Blender,Home & Kitchen,1,968.71,968.71,Completed,Agent_E
+ORD0150,2025-02-25,CUST0090,North,Jeans,Clothing,8,232.0,1856.0,Completed,Agent_C
+ORD0151,2025-11-15,CUST0158,East,Perfume,Beauty,7,846.7,5926.9,Completed,Agent_F
+ORD0152,2025-06-08,CUST0087,North,Mixer,Home & Kitchen,3,280.54,841.62,Completed,Agent_B
+ORD0153,2025-11-21,CUST0008,East,Shampoo,Beauty,2,150.46,300.92,Completed,Agent_B
+ORD0154,2025-07-09,CUST0080,North,Cricket Bat,Sports,8,347.49,2779.92,Cancelled,Agent_E
+ORD0155,2025-11-13,CUST0013,East,Face Cream,Beauty,1,164.02,164.02,Completed,Agent_F
+ORD0156,2025-05-20,CUST0056,East,Cricket Bat,Sports,10,447.62,4476.2,Completed,Agent_A
+ORD0157,2025-06-07,CUST0012,West,Air Fryer,Home & Kitchen,8,531.66,4253.28,Completed,Agent_E
+ORD0158,2025-04-19,CUST0197,West,Laptop,Electronics,4,308.41,1233.64,Cancelled,Agent_C
+ORD0159,2025-08-09,CUST0045,West,Mixer,Home & Kitchen,1,502.41,502.41,Completed,Agent_F
+ORD0160,2025-07-01,CUST0019,South,Sweater,Clothing,9,835.02,7515.18,Cancelled,Agent_A
+ORD0161,2025-06-10,CUST0148,South,Football,Sports,8,921.95,7375.6,Completed,Agent_F
+ORD0162,2025-06-16,CUST0044,South,Yoga Mat,Sports,2,410.98,821.96,Cancelled,Agent_C
+ORD0163,2025-10-29,CUST0103,East,Tablet,Electronics,2,250.88,501.76,Completed,Agent_C
+ORD0164,2025-02-09,CUST0131,East,Cookware Set,Home & Kitchen,6,781.33,4687.98,Completed,Agent_B
+ORD0165,2025-03-16,CUST0066,West,Vacuum Cleaner,Home & Kitchen,3,243.91,731.73,Completed,Agent_B
+ORD0166,2025-10-16,CUST0195,South,Headphones,Electronics,8,469.31,3754.48,Completed,Agent_E
+ORD0167,2025-02-04,CUST0121,South,Lipstick,Beauty,6,159.45,956.7,Completed,Agent_C
+ORD0168,2025-06-08,CUST0119,South,Face Cream,Beauty,6,512.26,3073.56,Completed,Agent_C
+ORD0169,2025-09-17,CUST0099,South,Mixer,Home & Kitchen,2,618.86,1237.72,Completed,Agent_F
+ORD0170,2025-06-14,CUST0155,South,Tablet,Electronics,10,655.32,6553.2,Completed,Agent_A
+ORD0171,2025-02-13,CUST0130,West,Football,Sports,6,982.56,5895.36,Completed,Agent_F
+ORD0172,2025-03-23,CUST0094,North,Cricket Bat,Sports,9,527.52,4747.68,Returned,Agent_D
+ORD0173,2025-11-20,CUST0166,North,Yoga Mat,Sports,10,61.84,618.4,Completed,Agent_A
+ORD0174,2025-12-03,CUST0155,West,Shampoo,Beauty,5,259.48,1297.4,Completed,Agent_E
+ORD0175,2025-12-24,CUST0170,South,Jacket,Clothing,5,968.02,4840.1,Completed,Agent_F
+ORD0176,2025-06-18,CUST0033,East,Smartphone,Electronics,9,382.91,3446.19,Completed,Agent_D
+ORD0177,2025-04-03,CUST0055,North,Lipstick,Beauty,1,368.97,368.97,Returned,Agent_D
+ORD0178,2025-06-01,CUST0026,East,Jeans,Clothing,3,163.4,490.2,Completed,Agent_E
+ORD0179,2025-04-03,CUST0178,West,Sweater,Clothing,7,162.71,1138.97,Completed,Agent_A
+ORD0180,2025-11-09,CUST0073,South,Yoga Mat,Sports,4,969.89,3879.56,Completed,Agent_B
+ORD0181,2025-10-20,CUST0113,South,Blender,Home & Kitchen,4,374.16,1496.64,Cancelled,Agent_D
+ORD0182,2025-04-13,CUST0155,West,Hair Dryer,Beauty,7,966.61,6766.27,Cancelled,Agent_A
+ORD0183,2025-12-31,CUST0133,East,Yoga Mat,Sports,9,934.95,8414.55,Completed,Agent_B
+ORD0184,2025-08-12,CUST0024,West,Blender,Home & Kitchen,9,155.88,1402.92,Cancelled,Agent_C
+ORD0185,2025-07-11,CUST0061,South,Tablet,Electronics,1,402.49,402.49,Returned,Agent_C
+ORD0186,2025-11-29,CUST0086,West,T-Shirt,Clothing,6,931.52,5589.12,Completed,Agent_C
+ORD0187,2025-01-03,CUST0021,East,Tennis Racket,Sports,8,454.12,3632.96,Completed,Agent_B
+ORD0188,2025-05-28,CUST0061,North,Hair Dryer,Beauty,9,429.02,3861.18,Completed,Agent_B
+ORD0189,2025-09-13,CUST0153,East,Dumbbells,Sports,8,72.18,577.44,Completed,Agent_E
+ORD0190,2025-11-11,CUST0091,West,Jeans,Clothing,5,434.95,2174.75,Completed,Agent_B
+ORD0191,2025-09-27,CUST0140,East,Smartwatch,Electronics,6,77.0,462.0,Completed,Agent_D
+ORD0192,2025-01-09,CUST0092,East,Tablet,Electronics,6,261.11,1566.66,Completed,Agent_F
+ORD0193,2025-06-30,CUST0140,North,Smartwatch,Electronics,6,142.08,852.48,Cancelled,Agent_B
+ORD0194,2025-02-02,CUST0184,South,Cricket Bat,Sports,3,813.38,2440.14,Completed,Agent_B
+ORD0195,2025-06-08,CUST0132,South,Headphones,Electronics,1,322.44,322.44,Returned,Agent_E
+ORD0196,2025-04-08,CUST0074,North,Yoga Mat,Sports,1,755.76,755.76,Cancelled,Agent_A
+ORD0197,2025-08-12,CUST0103,South,Vacuum Cleaner,Home & Kitchen,2,801.35,1602.7,Cancelled,Agent_D
+ORD0198,2025-07-08,CUST0133,North,Cookware Set,Home & Kitchen,8,695.15,5561.2,Cancelled,Agent_F
+ORD0199,2025-04-03,CUST0140,North,Football,Sports,7,606.43,4245.01,Completed,Agent_A
+ORD0200,2025-08-07,CUST0043,South,Vacuum Cleaner,Home & Kitchen,5,451.46,2257.3,Completed,Agent_A
+ORD0201,2025-01-30,CUST0020,South,Air Fryer,Home & Kitchen,7,281.81,1972.67,Completed,Agent_F
+ORD0202,2025-12-14,CUST0113,East,T-Shirt,Clothing,3,850.18,2550.54,Completed,Agent_B
+ORD0203,2025-01-17,CUST0155,West,Vacuum Cleaner,Home & Kitchen,7,949.97,6649.79,Completed,Agent_C
+ORD0204,2025-09-29,CUST0094,South,Blender,Home & Kitchen,2,578.18,1156.36,Completed,Agent_C
+ORD0205,2025-09-13,CUST0133,South,T-Shirt,Clothing,1,738.32,738.32,Returned,Agent_A
+ORD0206,2025-11-10,CUST0074,South,Vacuum Cleaner,Home & Kitchen,8,222.42,1779.36,Completed,Agent_B
+ORD0207,2025-08-16,CUST0023,North,Tablet,Electronics,3,899.69,2699.07,Completed,Agent_F
+ORD0208,2025-06-03,CUST0041,West,Smartwatch,Electronics,9,297.46,2677.14,Cancelled,Agent_E
+ORD0209,2025-05-02,CUST0127,East,T-Shirt,Clothing,4,794.15,3176.6,Completed,Agent_E
+ORD0210,2025-02-14,CUST0017,North,Blender,Home & Kitchen,9,138.47,1246.23,Completed,Agent_F
+ORD0211,2025-10-22,CUST0019,West,Dumbbells,Sports,7,771.47,5400.29,Returned,Agent_F
+ORD0212,2025-06-26,CUST0033,West,Tablet,Electronics,8,683.31,5466.48,Cancelled,Agent_B
+ORD0213,2025-09-23,CUST0040,North,Dumbbells,Sports,1,833.08,833.08,Completed,Agent_C
+ORD0214,2025-02-10,CUST0065,West,Jacket,Clothing,9,895.98,8063.82,Completed,Agent_E
+ORD0215,2025-02-17,CUST0129,West,Cookware Set,Home & Kitchen,5,618.28,3091.4,Completed,Agent_E
+ORD0216,2025-11-06,CUST0087,East,Jeans,Clothing,10,723.43,7234.3,Cancelled,Agent_A
+ORD0217,2025-04-18,CUST0197,South,Laptop,Electronics,10,272.01,2720.1,Completed,Agent_A
+ORD0218,2025-06-04,CUST0124,West,Dumbbells,Sports,5,645.49,3227.45,Cancelled,Agent_F
+ORD0219,2025-01-31,CUST0041,South,Yoga Mat,Sports,8,82.24,657.92,Completed,Agent_D
+ORD0220,2025-06-13,CUST0188,North,Jacket,Clothing,10,152.23,1522.3,Returned,Agent_B
+ORD0221,2025-05-04,CUST0120,East,Air Fryer,Home & Kitchen,9,115.12,1036.08,Completed,Agent_B
+ORD0222,2025-07-16,CUST0158,South,T-Shirt,Clothing,1,297.31,297.31,Completed,Agent_B
+ORD0223,2025-03-23,CUST0128,South,Air Fryer,Home & Kitchen,6,197.94,1187.64,Completed,Agent_C
+ORD0224,2025-09-16,CUST0118,West,Football,Sports,2,945.78,1891.56,Completed,Agent_C
+ORD0225,2025-12-01,CUST0173,South,Laptop,Electronics,5,499.95,2499.75,Completed,Agent_A
+ORD0226,2025-07-07,CUST0196,South,Tablet,Electronics,3,883.63,2650.89,Completed,Agent_D
+ORD0227,2025-10-11,CUST0074,East,Smartwatch,Electronics,9,202.71,1824.39,Completed,Agent_D
+ORD0228,2025-03-02,CUST0033,East,Lipstick,Beauty,10,683.59,6835.9,Completed,Agent_C
+ORD0229,2025-09-18,CUST0103,East,Lipstick,Beauty,3,207.07,621.21,Completed,Agent_B
+ORD0230,2025-11-07,CUST0132,West,Blender,Home & Kitchen,9,462.42,4161.78,Completed,Agent_E
+ORD0231,2025-06-03,CUST0152,North,Cookware Set,Home & Kitchen,7,990.71,6934.97,Completed,Agent_E
+ORD0232,2025-01-09,CUST0095,North,Shampoo,Beauty,10,306.79,3067.9,Completed,Agent_D
+ORD0233,2025-05-16,CUST0168,West,Lipstick,Beauty,1,600.94,600.94,Completed,Agent_E
+ORD0234,2025-11-14,CUST0199,South,Tennis Racket,Sports,9,632.73,5694.57,Completed,Agent_F
+ORD0235,2025-02-26,CUST0049,East,T-Shirt,Clothing,10,948.72,9487.2,Completed,Agent_D
+ORD0236,2025-11-10,CUST0121,East,Dress,Clothing,4,416.27,1665.08,Completed,Agent_E
+ORD0237,2025-09-02,CUST0135,South,Sweater,Clothing,6,998.14,5988.84,Completed,Agent_B
+ORD0238,2025-12-13,CUST0198,North,Dumbbells,Sports,6,550.81,3304.86,Completed,Agent_B
+ORD0239,2025-06-02,CUST0198,North,Jacket,Clothing,9,305.51,2749.59,Completed,Agent_F
+ORD0240,2025-05-21,CUST0074,East,Yoga Mat,Sports,8,355.32,2842.56,Completed,Agent_E
+ORD0241,2025-03-16,CUST0075,East,Cricket Bat,Sports,6,955.06,5730.36,Completed,Agent_F
+ORD0242,2025-09-03,CUST0055,West,Smartphone,Electronics,8,659.41,5275.28,Cancelled,Agent_C
+ORD0243,2025-10-28,CUST0062,West,Lipstick,Beauty,3,118.13,354.39,Completed,Agent_E
+ORD0244,2025-06-19,CUST0184,South,Jeans,Clothing,1,109.2,109.2,Completed,Agent_B
+ORD0245,2025-09-01,CUST0123,West,Smartwatch,Electronics,3,412.84,1238.52,Cancelled,Agent_C
+ORD0246,2025-02-15,CUST0167,West,Vacuum Cleaner,Home & Kitchen,1,908.86,908.86,Completed,Agent_F
+ORD0247,2025-04-01,CUST0010,South,Headphones,Electronics,7,883.42,6183.94,Cancelled,Agent_B
+ORD0248,2025-11-05,CUST0028,North,Mixer,Home & Kitchen,1,305.41,305.41,Completed,Agent_F
+ORD0249,2025-03-10,CUST0130,South,Hair Dryer,Beauty,8,890.37,7122.96,Completed,Agent_A
+ORD0250,2025-04-06,CUST0004,North,Cookware Set,Home & Kitchen,8,651.8,5214.4,Cancelled,Agent_E
+ORD0251,2025-07-27,CUST0110,North,Jeans,Clothing,10,857.59,8575.9,Completed,Agent_F
+ORD0252,2025-05-08,CUST0002,North,Headphones,Electronics,3,482.68,1448.04,Completed,Agent_D
+ORD0253,2025-10-21,CUST0003,North,Vacuum Cleaner,Home & Kitchen,5,586.64,2933.2,Completed,Agent_F
+ORD0254,2025-03-23,CUST0104,North,T-Shirt,Clothing,2,470.74,941.48,Completed,Agent_F
+ORD0255,2025-03-10,CUST0123,West,Vacuum Cleaner,Home & Kitchen,10,228.64,2286.4,Completed,Agent_E
+ORD0256,2025-10-03,CUST0171,West,Blender,Home & Kitchen,9,913.67,8223.03,Cancelled,Agent_F
+ORD0257,2025-12-27,CUST0093,East,Face Cream,Beauty,9,452.28,4070.52,Returned,Agent_A
+ORD0258,2025-10-02,CUST0039,West,Smartwatch,Electronics,9,210.14,1891.26,Completed,Agent_E
+ORD0259,2025-09-08,CUST0024,South,Football,Sports,4,719.75,2879.0,Cancelled,Agent_D
+ORD0260,2025-01-30,CUST0144,South,Sweater,Clothing,7,462.23,3235.61,Completed,Agent_C
+ORD0261,2025-04-22,CUST0149,East,Tablet,Electronics,5,818.29,4091.45,Completed,Agent_C
+ORD0262,2025-02-05,CUST0121,East,Smartwatch,Electronics,1,935.24,935.24,Completed,Agent_B
+ORD0263,2025-07-15,CUST0115,South,Dress,Clothing,6,992.93,5957.58,Completed,Agent_F
+ORD0264,2025-10-03,CUST0101,West,Perfume,Beauty,6,127.45,764.7,Completed,Agent_B
+ORD0265,2025-10-06,CUST0109,South,Laptop,Electronics,5,468.37,2341.85,Cancelled,Agent_B
+ORD0266,2025-02-27,CUST0009,South,Yoga Mat,Sports,3,282.89,848.67,Completed,Agent_A
+ORD0267,2025-01-18,CUST0115,East,Jeans,Clothing,2,109.89,219.78,Completed,Agent_A
+ORD0268,2025-01-29,CUST0036,North,Cricket Bat,Sports,4,544.36,2177.44,Completed,Agent_F
+ORD0269,2025-12-11,CUST0083,West,Lipstick,Beauty,10,601.94,6019.4,Completed,Agent_B
+ORD0270,2025-02-01,CUST0143,West,Perfume,Beauty,7,307.5,2152.5,Completed,Agent_D
+ORD0271,2025-11-26,CUST0172,South,Shampoo,Beauty,1,972.57,972.57,Cancelled,Agent_C
+ORD0272,2025-04-05,CUST0194,South,Cricket Bat,Sports,3,306.89,920.67,Completed,Agent_B
+ORD0273,2025-10-15,CUST0106,South,Cookware Set,Home & Kitchen,8,915.59,7324.72,Completed,Agent_B
+ORD0274,2025-11-28,CUST0021,South,Tennis Racket,Sports,5,211.3,1056.5,Cancelled,Agent_A
+ORD0275,2025-12-11,CUST0155,East,Perfume,Beauty,1,275.78,275.78,Cancelled,Agent_B
+ORD0276,2025-06-20,CUST0078,East,Hair Dryer,Beauty,4,484.6,1938.4,Completed,Agent_B
+ORD0277,2025-12-27,CUST0053,South,Tablet,Electronics,4,698.67,2794.68,Returned,Agent_E
+ORD0278,2025-11-29,CUST0092,North,Vacuum Cleaner,Home & Kitchen,7,471.59,3301.13,Completed,Agent_E
+ORD0279,2025-08-29,CUST0195,North,Cricket Bat,Sports,2,804.79,1609.58,Returned,Agent_C
+ORD0280,2025-04-24,CUST0190,West,Blender,Home & Kitchen,1,566.9,566.9,Completed,Agent_E
+ORD0281,2025-04-11,CUST0085,West,Hair Dryer,Beauty,7,302.24,2115.68,Completed,Agent_B
+ORD0282,2025-09-08,CUST0186,South,Dumbbells,Sports,6,264.75,1588.5,Completed,Agent_F
+ORD0283,2025-09-08,CUST0048,East,Cookware Set,Home & Kitchen,3,723.11,2169.33,Completed,Agent_A
+ORD0284,2025-11-19,CUST0060,East,Laptop,Electronics,7,146.12,1022.84,Completed,Agent_A
+ORD0285,2025-11-13,CUST0164,South,Sweater,Clothing,8,379.47,3035.76,Completed,Agent_A
+ORD0286,2025-01-09,CUST0136,North,Smartwatch,Electronics,9,417.23,3755.07,Completed,Agent_C
+ORD0287,2025-04-02,CUST0028,East,Smartwatch,Electronics,7,808.11,5656.77,Completed,Agent_B
+ORD0288,2025-07-01,CUST0069,South,Sweater,Clothing,9,259.89,2339.01,Completed,Agent_D
+ORD0289,2025-04-26,CUST0077,East,Dumbbells,Sports,4,990.33,3961.32,Completed,Agent_F
+ORD0290,2025-10-10,CUST0122,East,Laptop,Electronics,7,385.47,2698.29,Completed,Agent_F
+ORD0291,2025-11-27,CUST0085,East,T-Shirt,Clothing,8,846.88,6775.04,Cancelled,Agent_A
+ORD0292,2025-01-24,CUST0020,North,Jeans,Clothing,10,480.75,4807.5,Cancelled,Agent_E
+ORD0293,2025-04-17,CUST0151,West,Headphones,Electronics,6,25.5,153.0,Cancelled,Agent_F
+ORD0294,2025-05-04,CUST0146,South,Football,Sports,5,170.83,854.15,Completed,Agent_E
+ORD0295,2025-12-19,CUST0186,East,Blender,Home & Kitchen,3,792.59,2377.77,Completed,Agent_C
+ORD0296,2025-02-08,CUST0088,South,Laptop,Electronics,7,239.82,1678.74,Returned,Agent_C
+ORD0297,2025-07-02,CUST0142,South,Smartphone,Electronics,8,495.7,3965.6,Completed,Agent_F
+ORD0298,2025-06-01,CUST0064,East,Shampoo,Beauty,2,774.45,1548.9,Completed,Agent_B
+ORD0299,2025-02-24,CUST0024,East,Tennis Racket,Sports,7,323.51,2264.57,Returned,Agent_D
+ORD0300,2025-04-06,CUST0111,South,Vacuum Cleaner,Home & Kitchen,2,141.18,282.36,Completed,Agent_E
+ORD0301,2025-10-11,CUST0024,North,Football,Sports,1,98.72,98.72,Cancelled,Agent_A
+ORD0302,2025-10-14,CUST0063,West,Blender,Home & Kitchen,7,781.38,5469.66,Completed,Agent_B
+ORD0303,2025-03-16,CUST0017,West,Jacket,Clothing,5,275.72,1378.6,Completed,Agent_D
+ORD0304,2025-05-07,CUST0185,South,Blender,Home & Kitchen,2,367.51,735.02,Completed,Agent_B
+ORD0305,2025-07-22,CUST0086,South,Football,Sports,3,311.61,934.83,Cancelled,Agent_C
+ORD0306,2025-11-30,CUST0153,West,Yoga Mat,Sports,7,817.32,5721.24,Completed,Agent_E
+ORD0307,2025-07-23,CUST0082,North,Dress,Clothing,6,185.86,1115.16,Completed,Agent_F
+ORD0308,2025-05-24,CUST0101,North,Dumbbells,Sports,4,332.63,1330.52,Completed,Agent_E
+ORD0309,2025-10-09,CUST0007,South,Sweater,Clothing,9,188.13,1693.17,Returned,Agent_B
+ORD0310,2025-07-29,CUST0173,South,Yoga Mat,Sports,2,820.78,1641.56,Completed,Agent_C
+ORD0311,2025-07-13,CUST0019,South,Jacket,Clothing,3,718.08,2154.24,Returned,Agent_D
+ORD0312,2025-12-21,CUST0108,East,Shampoo,Beauty,9,511.55,4603.95,Cancelled,Agent_C
+ORD0313,2025-05-08,CUST0169,North,Hair Dryer,Beauty,2,118.28,236.56,Completed,Agent_E
+ORD0314,2025-06-19,CUST0111,East,Smartwatch,Electronics,7,967.14,6769.98,Completed,Agent_C
+ORD0315,2025-12-19,CUST0148,West,Sweater,Clothing,9,562.41,5061.69,Completed,Agent_D
+ORD0316,2025-01-13,CUST0124,East,Dumbbells,Sports,9,159.24,1433.16,Completed,Agent_A
+ORD0317,2025-08-22,CUST0053,South,Headphones,Electronics,6,318.77,1912.62,Completed,Agent_A
+ORD0318,2025-01-23,CUST0182,East,Cricket Bat,Sports,6,76.5,459.0,Completed,Agent_C
+ORD0319,2025-10-10,CUST0041,North,Headphones,Electronics,4,520.83,2083.32,Completed,Agent_D
+ORD0320,2025-12-03,CUST0111,South,Dress,Clothing,3,194.52,583.56,Completed,Agent_E
+ORD0321,2025-01-03,CUST0181,West,Dress,Clothing,10,435.26,4352.6,Completed,Agent_F
+ORD0322,2025-10-02,CUST0048,North,Smartwatch,Electronics,2,801.51,1603.02,Completed,Agent_D
+ORD0323,2025-11-24,CUST0081,South,Smartphone,Electronics,8,532.44,4259.52,Completed,Agent_E
+ORD0324,2025-11-13,CUST0045,North,Smartphone,Electronics,6,847.06,5082.36,Returned,Agent_E
+ORD0325,2025-06-06,CUST0030,West,Headphones,Electronics,6,126.68,760.08,Completed,Agent_B
+ORD0326,2025-10-22,CUST0099,South,Shampoo,Beauty,7,600.46,4203.22,Completed,Agent_F
+ORD0327,2025-05-28,CUST0036,West,Perfume,Beauty,9,175.2,1576.8,Completed,Agent_D
+ORD0328,2025-09-06,CUST0035,West,Face Cream,Beauty,6,952.32,5713.92,Cancelled,Agent_E
+ORD0329,2025-08-01,CUST0182,South,Shampoo,Beauty,7,687.85,4814.95,Completed,Agent_A
+ORD0330,2025-05-21,CUST0058,North,Face Cream,Beauty,4,299.17,1196.68,Completed,Agent_D
+ORD0331,2025-10-21,CUST0030,North,Shampoo,Beauty,9,515.7,4641.3,Cancelled,Agent_C
+ORD0332,2025-08-06,CUST0027,West,Face Cream,Beauty,8,550.89,4407.12,Completed,Agent_A
+ORD0333,2025-02-14,CUST0113,East,Yoga Mat,Sports,6,863.58,5181.48,Cancelled,Agent_B
+ORD0334,2025-11-09,CUST0162,South,Sweater,Clothing,6,862.44,5174.64,Completed,Agent_B
+ORD0335,2025-09-30,CUST0072,West,Jeans,Clothing,1,574.37,574.37,Completed,Agent_F
+ORD0336,2025-09-21,CUST0174,East,Vacuum Cleaner,Home & Kitchen,10,274.67,2746.7,Completed,Agent_D
+ORD0337,2025-03-09,CUST0064,West,Smartphone,Electronics,3,704.41,2113.23,Completed,Agent_B
+ORD0338,2025-05-18,CUST0161,South,Cricket Bat,Sports,3,581.65,1744.95,Completed,Agent_A
+ORD0339,2025-12-22,CUST0095,South,Tablet,Electronics,9,752.3,6770.7,Returned,Agent_C
+ORD0340,2025-08-23,CUST0163,North,Face Cream,Beauty,2,733.62,1467.24,Cancelled,Agent_E
+ORD0341,2025-09-11,CUST0069,North,Tennis Racket,Sports,7,826.6,5786.2,Cancelled,Agent_C
+ORD0342,2025-09-06,CUST0088,East,Hair Dryer,Beauty,3,570.48,1711.44,Completed,Agent_F
+ORD0343,2025-03-22,CUST0113,South,Football,Sports,2,930.14,1860.28,Completed,Agent_D
+ORD0344,2025-05-21,CUST0024,North,Jeans,Clothing,5,167.39,836.95,Completed,Agent_C
+ORD0345,2025-12-25,CUST0194,West,T-Shirt,Clothing,7,629.35,4405.45,Completed,Agent_A
+ORD0346,2025-03-09,CUST0152,West,Laptop,Electronics,4,482.04,1928.16,Completed,Agent_D
+ORD0347,2025-08-05,CUST0178,West,Laptop,Electronics,6,818.94,4913.64,Completed,Agent_B
+ORD0348,2025-07-08,CUST0077,West,Football,Sports,2,112.17,224.34,Completed,Agent_B
+ORD0349,2025-11-09,CUST0167,West,T-Shirt,Clothing,9,567.66,5108.94,Completed,Agent_F
+ORD0350,2025-08-15,CUST0056,East,Jeans,Clothing,7,619.92,4339.44,Cancelled,Agent_B
+ORD0351,2025-08-08,CUST0081,West,Smartwatch,Electronics,7,358.02,2506.14,Completed,Agent_F
+ORD0352,2025-11-08,CUST0073,East,Headphones,Electronics,9,604.99,5444.91,Cancelled,Agent_F
+ORD0353,2025-04-07,CUST0192,South,Cookware Set,Home & Kitchen,9,610.86,5497.74,Completed,Agent_A
+ORD0354,2025-09-13,CUST0164,East,Dress,Clothing,7,121.62,851.34,Completed,Agent_A
+ORD0355,2025-10-19,CUST0108,North,Vacuum Cleaner,Home & Kitchen,3,392.97,1178.91,Completed,Agent_B
+ORD0356,2025-01-08,CUST0068,West,Football,Sports,1,591.49,591.49,Completed,Agent_A
+ORD0357,2025-09-14,CUST0197,South,Dumbbells,Sports,5,632.28,3161.4,Completed,Agent_D
+ORD0358,2025-05-23,CUST0022,North,Smartwatch,Electronics,9,619.89,5579.01,Completed,Agent_B
+ORD0359,2025-11-21,CUST0196,East,Sweater,Clothing,6,396.82,2380.92,Completed,Agent_D
+ORD0360,2025-08-11,CUST0030,South,T-Shirt,Clothing,4,95.35,381.4,Completed,Agent_A
+ORD0361,2025-03-12,CUST0180,East,Cookware Set,Home & Kitchen,2,22.54,45.08,Completed,Agent_C
+ORD0362,2025-03-06,CUST0192,North,Hair Dryer,Beauty,5,175.29,876.45,Completed,Agent_A
+ORD0363,2025-02-02,CUST0068,East,Smartphone,Electronics,7,279.26,1954.82,Completed,Agent_E
+ORD0364,2025-03-27,CUST0095,West,Mixer,Home & Kitchen,8,860.77,6886.16,Completed,Agent_A
+ORD0365,2025-01-02,CUST0012,East,Face Cream,Beauty,4,743.37,2973.48,Completed,Agent_D
+ORD0366,2025-01-19,CUST0142,South,Blender,Home & Kitchen,3,187.17,561.51,Completed,Agent_B
+ORD0367,2025-10-20,CUST0096,East,Yoga Mat,Sports,5,827.74,4138.7,Completed,Agent_A
+ORD0368,2025-07-25,CUST0018,South,Jeans,Clothing,9,981.6,8834.4,Cancelled,Agent_C
+ORD0369,2025-07-08,CUST0052,North,Mixer,Home & Kitchen,9,462.18,4159.62,Completed,Agent_C
+ORD0370,2025-09-10,CUST0198,West,Perfume,Beauty,8,374.59,2996.72,Completed,Agent_E
+ORD0371,2025-01-13,CUST0060,North,Jeans,Clothing,1,933.07,933.07,Completed,Agent_F
+ORD0372,2025-07-12,CUST0189,North,Smartphone,Electronics,1,761.34,761.34,Completed,Agent_E
+ORD0373,2025-03-14,CUST0183,North,Dress,Clothing,8,961.57,7692.56,Completed,Agent_B
+ORD0374,2025-02-13,CUST0149,East,Shampoo,Beauty,6,463.87,2783.22,Completed,Agent_F
+ORD0375,2025-08-11,CUST0170,West,Football,Sports,10,572.14,5721.4,Completed,Agent_C
+ORD0376,2025-05-20,CUST0060,East,Blender,Home & Kitchen,6,324.88,1949.28,Returned,Agent_B
+ORD0377,2025-08-19,CUST0120,North,Face Cream,Beauty,3,114.6,343.8,Completed,Agent_E
+ORD0378,2025-05-16,CUST0031,East,Cookware Set,Home & Kitchen,8,315.22,2521.76,Completed,Agent_F
+ORD0379,2025-06-17,CUST0038,East,Air Fryer,Home & Kitchen,1,222.87,222.87,Completed,Agent_C
+ORD0380,2025-05-14,CUST0045,East,Dumbbells,Sports,1,680.41,680.41,Returned,Agent_D
+ORD0381,2025-02-22,CUST0036,East,Hair Dryer,Beauty,4,103.78,415.12,Completed,Agent_B
+ORD0382,2025-11-19,CUST0166,East,Jeans,Clothing,7,378.52,2649.64,Completed,Agent_C
+ORD0383,2025-11-27,CUST0114,West,Laptop,Electronics,2,205.77,411.54,Completed,Agent_C
+ORD0384,2025-10-21,CUST0111,South,Laptop,Electronics,8,60.13,481.04,Completed,Agent_D
+ORD0385,2025-04-06,CUST0071,North,Tennis Racket,Sports,6,222.57,1335.42,Completed,Agent_B
+ORD0386,2025-11-28,CUST0076,South,Smartwatch,Electronics,10,620.81,6208.1,Completed,Agent_E
+ORD0387,2025-03-12,CUST0108,West,Football,Sports,2,286.98,573.96,Completed,Agent_E
+ORD0388,2025-07-03,CUST0123,South,Sweater,Clothing,1,989.51,989.51,Completed,Agent_E
+ORD0389,2025-01-14,CUST0082,West,Lipstick,Beauty,7,277.73,1944.11,Completed,Agent_C
+ORD0390,2025-10-27,CUST0060,West,Tablet,Electronics,9,363.86,3274.74,Completed,Agent_F
+ORD0391,2025-01-29,CUST0196,West,Jacket,Clothing,9,818.12,7363.08,Completed,Agent_D
+ORD0392,2025-06-12,CUST0189,North,Cookware Set,Home & Kitchen,3,244.19,732.57,Returned,Agent_A
+ORD0393,2025-04-07,CUST0127,North,Air Fryer,Home & Kitchen,10,150.68,1506.8,Completed,Agent_A
+ORD0394,2025-01-11,CUST0135,South,Laptop,Electronics,4,605.65,2422.6,Completed,Agent_E
+ORD0395,2025-06-15,CUST0016,East,Jeans,Clothing,6,719.77,4318.62,Completed,Agent_F
+ORD0396,2025-02-07,CUST0096,South,T-Shirt,Clothing,9,862.06,7758.54,Completed,Agent_C
+ORD0397,2025-08-12,CUST0164,South,Vacuum Cleaner,Home & Kitchen,3,976.1,2928.3,Completed,Agent_B
+ORD0398,2025-10-29,CUST0045,South,Hair Dryer,Beauty,6,231.0,1386.0,Completed,Agent_F
+ORD0399,2025-12-26,CUST0147,South,Cookware Set,Home & Kitchen,3,731.54,2194.62,Cancelled,Agent_E
+ORD0400,2025-11-10,CUST0057,East,Headphones,Electronics,10,325.03,3250.3,Returned,Agent_B
+ORD0401,2025-06-13,CUST0043,East,Mixer,Home & Kitchen,4,353.34,1413.36,Cancelled,Agent_F
+ORD0402,2025-05-08,CUST0178,East,Blender,Home & Kitchen,1,272.56,272.56,Completed,Agent_A
+ORD0403,2025-08-03,CUST0043,South,Laptop,Electronics,7,443.84,3106.88,Completed,Agent_D
+ORD0404,2025-09-03,CUST0148,West,Air Fryer,Home & Kitchen,7,110.41,772.87,Completed,Agent_A
+ORD0405,2025-02-23,CUST0019,North,Smartphone,Electronics,1,325.53,325.53,Completed,Agent_D
+ORD0406,2025-02-17,CUST0087,South,T-Shirt,Clothing,9,942.42,8481.78,Completed,Agent_D
+ORD0407,2025-02-21,CUST0085,West,Sweater,Clothing,7,165.53,1158.71,Returned,Agent_D
+ORD0408,2025-06-02,CUST0061,East,Hair Dryer,Beauty,5,663.99,3319.95,Completed,Agent_E
+ORD0409,2025-01-02,CUST0110,East,Shampoo,Beauty,3,63.96,191.88,Completed,Agent_F
+ORD0410,2025-04-16,CUST0044,North,Shampoo,Beauty,4,106.02,424.08,Returned,Agent_D
+ORD0411,2025-12-05,CUST0068,East,Smartphone,Electronics,7,476.24,3333.68,Completed,Agent_D
+ORD0412,2025-08-17,CUST0012,North,Jacket,Clothing,7,375.71,2629.97,Completed,Agent_C
+ORD0413,2025-12-23,CUST0171,East,Jacket,Clothing,10,71.02,710.2,Completed,Agent_C
+ORD0414,2025-02-01,CUST0100,South,Shampoo,Beauty,10,235.24,2352.4,Returned,Agent_F
+ORD0415,2025-02-10,CUST0102,East,Dumbbells,Sports,4,481.5,1926.0,Completed,Agent_E
+ORD0416,2025-08-18,CUST0045,West,Hair Dryer,Beauty,3,129.08,387.24,Returned,Agent_B
+ORD0417,2025-12-16,CUST0112,West,T-Shirt,Clothing,7,87.58,613.06,Returned,Agent_F
+ORD0418,2025-02-04,CUST0023,South,Sweater,Clothing,5,326.55,1632.75,Completed,Agent_E
+ORD0419,2025-01-07,CUST0180,South,Vacuum Cleaner,Home & Kitchen,9,463.58,4172.22,Completed,Agent_B
+ORD0420,2025-02-21,CUST0028,East,Sweater,Clothing,10,586.85,5868.5,Cancelled,Agent_E
+ORD0421,2025-09-06,CUST0147,South,Blender,Home & Kitchen,5,389.21,1946.05,Completed,Agent_C
+ORD0422,2025-12-22,CUST0103,East,Tennis Racket,Sports,10,612.57,6125.7,Completed,Agent_C
+ORD0423,2025-07-10,CUST0006,North,T-Shirt,Clothing,8,921.63,7373.04,Cancelled,Agent_C
+ORD0424,2025-12-17,CUST0026,West,Vacuum Cleaner,Home & Kitchen,8,859.65,6877.2,Completed,Agent_F
+ORD0425,2025-11-06,CUST0166,East,Yoga Mat,Sports,5,731.51,3657.55,Completed,Agent_B
+ORD0426,2025-01-29,CUST0132,West,Cricket Bat,Sports,9,868.52,7816.68,Completed,Agent_F
+ORD0427,2025-09-26,CUST0146,East,Shampoo,Beauty,3,782.71,2348.13,Completed,Agent_B
+ORD0428,2025-07-04,CUST0181,West,Headphones,Electronics,1,461.88,461.88,Completed,Agent_D
+ORD0429,2025-05-04,CUST0096,South,Shampoo,Beauty,2,684.36,1368.72,Completed,Agent_B
+ORD0430,2025-03-25,CUST0067,East,Dumbbells,Sports,9,356.26,3206.34,Completed,Agent_D
+ORD0431,2025-04-20,CUST0057,West,Headphones,Electronics,10,782.03,7820.3,Completed,Agent_C
+ORD0432,2025-12-16,CUST0003,South,Dumbbells,Sports,1,865.98,865.98,Returned,Agent_F
+ORD0433,2025-11-08,CUST0079,North,Sweater,Clothing,1,231.53,231.53,Completed,Agent_D
+ORD0434,2025-06-04,CUST0174,South,Blender,Home & Kitchen,5,226.03,1130.15,Completed,Agent_A
+ORD0435,2025-11-08,CUST0073,North,Lipstick,Beauty,9,650.87,5857.83,Completed,Agent_D
+ORD0436,2025-05-22,CUST0067,North,Smartphone,Electronics,5,644.19,3220.95,Completed,Agent_E
+ORD0437,2025-06-13,CUST0175,West,T-Shirt,Clothing,10,410.06,4100.6,Completed,Agent_F
+ORD0438,2025-07-27,CUST0100,East,Yoga Mat,Sports,5,907.84,4539.2,Completed,Agent_E
+ORD0439,2025-11-23,CUST0122,North,Jacket,Clothing,4,689.45,2757.8,Completed,Agent_B
+ORD0440,2025-03-07,CUST0190,North,Perfume,Beauty,5,106.63,533.15,Completed,Agent_E
+ORD0441,2025-04-25,CUST0191,North,Jacket,Clothing,2,230.03,460.06,Completed,Agent_C
+ORD0442,2025-03-02,CUST0121,East,Vacuum Cleaner,Home & Kitchen,10,301.11,3011.1,Cancelled,Agent_E
+ORD0443,2025-04-10,CUST0129,East,Hair Dryer,Beauty,2,477.5,955.0,Cancelled,Agent_D
+ORD0444,2025-03-19,CUST0036,West,Lipstick,Beauty,7,63.52,444.64,Completed,Agent_E
+ORD0445,2025-04-03,CUST0200,East,Tennis Racket,Sports,6,863.77,5182.62,Completed,Agent_F
+ORD0446,2025-05-21,CUST0054,West,Jacket,Clothing,1,14.67,14.67,Completed,Agent_B
+ORD0447,2025-11-21,CUST0110,South,Football,Sports,3,618.33,1854.99,Completed,Agent_D
+ORD0448,2025-07-11,CUST0004,North,Football,Sports,1,538.44,538.44,Cancelled,Agent_E
+ORD0449,2025-05-08,CUST0058,North,T-Shirt,Clothing,1,630.42,630.42,Completed,Agent_A
+ORD0450,2025-02-03,CUST0012,North,Dumbbells,Sports,10,313.05,3130.5,Returned,Agent_D
+ORD0451,2025-12-18,CUST0035,North,Hair Dryer,Beauty,9,344.46,3100.14,Returned,Agent_D
+ORD0452,2025-07-26,CUST0005,West,Cookware Set,Home & Kitchen,3,948.6,2845.8,Completed,Agent_B
+ORD0453,2025-03-05,CUST0094,East,T-Shirt,Clothing,10,509.59,5095.9,Completed,Agent_F
+ORD0454,2025-01-25,CUST0170,East,Air Fryer,Home & Kitchen,10,58.1,581.0,Completed,Agent_A
+ORD0455,2025-03-05,CUST0141,North,Laptop,Electronics,7,449.87,3149.09,Completed,Agent_B
+ORD0456,2025-02-21,CUST0170,North,T-Shirt,Clothing,5,426.66,2133.3,Completed,Agent_F
+ORD0457,2025-11-13,CUST0031,North,Dress,Clothing,2,516.47,1032.94,Completed,Agent_A
+ORD0458,2025-05-15,CUST0134,West,Tennis Racket,Sports,10,207.75,2077.5,Completed,Agent_D
+ORD0459,2025-04-17,CUST0177,South,Cookware Set,Home & Kitchen,1,552.66,552.66,Completed,Agent_A
+ORD0460,2025-12-09,CUST0127,West,Laptop,Electronics,2,836.88,1673.76,Returned,Agent_E
+ORD0461,2025-08-22,CUST0076,North,Laptop,Electronics,5,647.89,3239.45,Completed,Agent_A
+ORD0462,2025-12-13,CUST0081,South,T-Shirt,Clothing,5,366.61,1833.05,Completed,Agent_A
+ORD0463,2025-03-29,CUST0085,North,Laptop,Electronics,3,666.72,2000.16,Cancelled,Agent_E
+ORD0464,2025-04-04,CUST0030,South,Mixer,Home & Kitchen,6,816.81,4900.86,Completed,Agent_D
+ORD0465,2025-11-29,CUST0043,East,Blender,Home & Kitchen,8,801.9,6415.2,Completed,Agent_F
+ORD0466,2025-10-30,CUST0124,South,Headphones,Electronics,2,421.87,843.74,Completed,Agent_D
+ORD0467,2025-03-08,CUST0124,South,Air Fryer,Home & Kitchen,1,863.95,863.95,Completed,Agent_D
+ORD0468,2025-06-10,CUST0004,West,Football,Sports,2,269.0,538.0,Returned,Agent_F
+ORD0469,2025-11-13,CUST0025,South,Air Fryer,Home & Kitchen,9,691.36,6222.24,Completed,Agent_B
+ORD0470,2025-10-13,CUST0157,East,Yoga Mat,Sports,7,157.17,1100.19,Completed,Agent_B
+ORD0471,2025-02-08,CUST0193,South,Shampoo,Beauty,8,870.72,6965.76,Completed,Agent_C
+ORD0472,2025-11-26,CUST0097,South,Mixer,Home & Kitchen,9,230.48,2074.32,Cancelled,Agent_A
+ORD0473,2025-09-13,CUST0115,North,Cricket Bat,Sports,10,453.62,4536.2,Completed,Agent_D
+ORD0474,2025-10-13,CUST0141,East,Laptop,Electronics,7,418.22,2927.54,Cancelled,Agent_E
+ORD0475,2025-12-02,CUST0172,South,Lipstick,Beauty,9,566.71,5100.39,Returned,Agent_C
+ORD0476,2025-11-14,CUST0154,South,Headphones,Electronics,8,338.65,2709.2,Completed,Agent_C
+ORD0477,2025-04-24,CUST0001,North,Football,Sports,2,761.73,1523.46,Completed,Agent_F
+ORD0478,2025-02-24,CUST0012,West,Air Fryer,Home & Kitchen,9,380.15,3421.35,Completed,Agent_F
+ORD0479,2025-04-07,CUST0031,South,Football,Sports,5,614.74,3073.7,Completed,Agent_B
+ORD0480,2025-11-21,CUST0173,East,Mixer,Home & Kitchen,7,56.04,392.28,Cancelled,Agent_D
+ORD0481,2025-09-13,CUST0002,East,Dumbbells,Sports,9,143.29,1289.61,Completed,Agent_D
+ORD0482,2025-04-01,CUST0178,West,Shampoo,Beauty,9,783.27,7049.43,Completed,Agent_B
+ORD0483,2025-06-14,CUST0130,South,Tablet,Electronics,10,610.1,6101.0,Completed,Agent_E
+ORD0484,2025-05-31,CUST0116,West,Jacket,Clothing,7,963.96,6747.72,Completed,Agent_E
+ORD0485,2025-12-31,CUST0189,West,Lipstick,Beauty,9,862.1,7758.9,Completed,Agent_E
+ORD0486,2025-11-29,CUST0046,North,Vacuum Cleaner,Home & Kitchen,3,981.52,2944.56,Completed,Agent_C
+ORD0487,2025-12-08,CUST0182,South,Shampoo,Beauty,10,574.93,5749.3,Completed,Agent_E
+ORD0488,2025-01-13,CUST0098,West,Blender,Home & Kitchen,1,527.5,527.5,Completed,Agent_A
+ORD0489,2025-12-16,CUST0065,West,Jacket,Clothing,3,983.7,2951.1,Cancelled,Agent_F
+ORD0490,2025-08-20,CUST0027,West,Cookware Set,Home & Kitchen,9,41.98,377.82,Completed,Agent_E
+ORD0491,2025-12-23,CUST0074,East,Tennis Racket,Sports,9,786.46,7078.14,Returned,Agent_D
+ORD0492,2025-05-09,CUST0052,South,Yoga Mat,Sports,9,63.26,569.34,Cancelled,Agent_F
+ORD0493,2025-04-11,CUST0199,West,Air Fryer,Home & Kitchen,9,741.07,6669.63,Completed,Agent_B
+ORD0494,2025-03-03,CUST0097,East,Headphones,Electronics,3,737.73,2213.19,Completed,Agent_E
+ORD0495,2025-05-11,CUST0002,North,Cookware Set,Home & Kitchen,3,588.15,1764.45,Completed,Agent_B
+ORD0496,2025-11-17,CUST0158,North,Headphones,Electronics,6,600.91,3605.46,Completed,Agent_E
+ORD0497,2025-06-12,CUST0135,West,Lipstick,Beauty,2,786.19,1572.38,Returned,Agent_E
+ORD0498,2025-10-02,CUST0104,East,Smartwatch,Electronics,3,421.77,1265.31,Completed,Agent_B
+ORD0499,2025-11-13,CUST0136,South,Vacuum Cleaner,Home & Kitchen,6,300.64,1803.84,Returned,Agent_F
+ORD0500,2025-11-25,CUST0158,West,Laptop,Electronics,6,451.21,2707.26,Returned,Agent_F

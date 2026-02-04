@@ -1,0 +1,98 @@
+Regional Sales Dashboard – Insight Report
+
+Case Study Overview
+
+This dashboard was developed to analyze regional sales performance,
+identify operational bottlenecks, and evaluate revenue loss caused by
+order cancellations and product returns. The analysis was conducted
+using the dataset “RegionalSales2025.csv”. Additionally, SQL queries
+were used to preprocess, filter, and aggregate the data before
+visualizing it in the dashboard.
+
+Key Insights
+
+1.  Overall Sales Performance The dashboard indicates that total
+    completed sales reached approximately $1.04M. This reflects a strong
+    overall performance, showing that the majority of orders are
+    successfully completed. The total order count is 500, indicating
+    healthy transaction volume across regions.
+
+2.  Average Order Value (AOV) The average order value stands at
+    approximately $2.78K. This suggests that customers are making
+    moderately high-value purchases, which contributes positively to
+    revenue growth.
+
+3.  Cancellation and Return Impact A total of 74 cancellations and 53
+    returns were observed. These two factors together contribute
+    significantly to revenue loss, which is estimated at approximately
+    $368.91K. The Order Status pie chart shows that completed orders
+    dominate at 74.6%, while cancellations and returns account for
+    nearly 25% of order activity, representing a major operational
+    concern.
+
+4.  Regional Performance Analysis The heatmap reveals that the South
+    region generates the highest revenue across most product categories.
+    The North and West regions show stable performance, while certain
+    categories underperform in specific regions, indicating possible
+    supply-demand mismatches.
+
+5.  Category Performance Trends Sports and Electronics categories
+    contribute the highest sales figures overall. Beauty and Home &
+    Kitchen categories show moderate performance but may have growth
+    potential if marketing or distribution strategies are optimized.
+
+6.  Monthly Sales Trend The monthly sales line chart reveals a gradual
+    downward trend after initial peak months. This decline suggests
+    possible seasonal demand variations, customer retention challenges,
+    or market competition factors that require further investigation.
+
+SQL Integration
+
+SQL queries were used to prepare the dataset for analysis. These queries
+helped in:
+
+• Filtering completed, cancelled, and returned orders. • Aggregating
+sales values by region and product category. • Calculating average order
+value and revenue loss. • Structuring data to support dashboard
+visualizations.
+
+The SQL preprocessing ensured data accuracy, faster dashboard loading,
+and reliable business insights.
+
+Business Challenges Identified
+
+• High cancellation and return rates contributing to revenue leakage. •
+Declining monthly sales trend after peak periods. • Uneven category
+performance across regions. • Potential operational inefficiencies in
+specific sales regions.
+
+Future Recommendations
+
+1.  Improve Return and Cancellation Management Introduce stricter order
+    validation processes, improve product descriptions, and enhance
+    customer support to reduce cancellations and returns.
+
+2.  Regional Marketing Optimization Focus targeted promotions on
+    underperforming regions and categories to balance sales
+    distribution.
+
+3.  Predictive Sales Forecasting Use machine learning models to forecast
+    seasonal demand and optimize inventory planning.
+
+4.  Customer Behavior Analysis Analyze repeat purchase patterns and
+    customer segmentation to improve retention strategies.
+
+5.  Real-Time Dashboard Automation Integrate live data sources with SQL
+    pipelines to enable real-time monitoring of sales and operational
+    performance.
+
+6.  Performance Monitoring KPIs Introduce additional KPIs such as
+    Customer Lifetime Value, Return Rate Percentage, and Sales
+    Conversion Rate for deeper insights.
+
+Conclusion
+
+The dashboard successfully highlights key revenue drivers and
+operational challenges. SQL-based data preparation ensured reliable
+insights, while interactive visualizations help decision-makers identify
+problem areas and develop strategic improvement plans.
